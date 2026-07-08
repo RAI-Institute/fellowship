@@ -1,0 +1,8 @@
+# The fellowship repo is owned by fellows, with the community-manager function
+# (maintainers) keeping onboarding and structure coherent.
+# Team names are placeholders until a human org admin creates the teams
+# and supplies real GitHub handles (see the org GOVERNANCE.md).
+
+*               @RAI-Institute/fellows
+/onboarding.md  @RAI-Institute/maintainers
+/tracks/        @RAI-Institute/maintainers

@@ -1,5 +1,9 @@
 # RAI-Institute Fellowship
 
+[![Tracks](https://img.shields.io/badge/tracks-4-1E5C46)](#tracks)
+[![License](https://img.shields.io/badge/license-CC--BY--4.0-2ea44f)](./LICENSE)
+[![Onboarding](https://img.shields.io/badge/docs-onboarding-8250df)](./onboarding.md)
+
 The fellowship is how people get involved with RAI-Institute and do the hands-on work of building open infrastructure for agentic AI governance. Fellows contribute across the framework, the registry, the demos, and the community.
 
 ## Tracks
